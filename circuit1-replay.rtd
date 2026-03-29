@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RTMapsDiagram version="4.8.0" EngineVersion="4.14" xmlns="http://schemas.intempora.com/RTMaps/2011/RTMapsFiles" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schemas.intempora.com/RTMaps/2011/RTMapsFiles http://www.intempora.com/schemas/RTMaps/2011/RTMapsDiagram.xsd">
+  <RequiredPackages>
+    <File Version="3.7.2"><![CDATA[C:/Program Files/Intempora/RTMaps 4/packages/rtmaps_velodyne.pck]]><Relative><![CDATA[%RTMAPS_INSTDIR%/packages/rtmaps_velodyne.pck]]></Relative></File>
+    <File Version="1.0"><![CDATA[C:/Users/Sanika Patil/Downloads/adas final/AdasProj/packages/adas.pck]]><Relative><![CDATA[%RTMAPS_DIAGRAMDIR%/AdasProj/packages/adas.pck]]></Relative></File>
+  </RequiredPackages>
+  <EngineProperties>
+    <Property LongName="Engine.startTimespeed" Type="1">1000</Property>
+    <Property LongName="Engine.startTime" Type="1">0</Property>
+    <Property LongName="Engine.session" Type="3"><![CDATA[unspecified]]></Property>
+    <Property LongName="Engine.recordingAtStart" Type="0">true</Property>
+    <Property LongName="Engine.recording" Type="0">true</Property>
+    <Property LongName="Engine.sequentialStart" Type="0">false</Property>
+    <Property LongName="Engine.shutdownTimeout" Type="1">10000000</Property>
+    <Property LongName="Engine.autoDetectStartTime" Type="0">true</Property>
+    <Property LongName="Engine.coreFunctionsToSaveInDiag" Type="4"><![CDATA[0|-1]]></Property>
+    <Property LongName="Engine.useUTCTimeReference" Type="0">false</Property>
+    <Property LongName="Engine.fastForwardThreshold" Type="1">2000</Property>
+    <Property LongName="Engine.fastRewindThreshold" Type="1">-2000</Property>
+    <Property LongName="Engine.priorityClass" Type="4"><![CDATA[3|0|Shared Time|Preemptive|Auto]]></Property>
+    <Property LongName="Engine.posixTimerThread" Type="4"><![CDATA[3|0|Auto|Timer Interval|Real Time Clock]]></Property>
+    <Property LongName="Engine.posixRealTimeClockIrqFrequency" Type="4"><![CDATA[4|0|1024|2048|4096|8192]]></Property>
+    <Property LongName="Engine.posixPreemptiveSchedulingPolicy" Type="4"><![CDATA[2|0|FIFO|Round Robin]]></Property>
+    <Property LongName="Engine.windowsUsePerformanceCounter" Type="0">true</Property>
+  </EngineProperties>
+  <ClocksManagement>
+    <Property LongName="ClocksManagement.activeClock" Type="4"><![CDATA[1|0|RTMaps_standard_clock]]></Property>
+  </ClocksManagement>
+  <Component InstanceName="bypass_1" Model="bypass" Version="1.5.6" x="1032" y="392" z="0">
+    <Input LongName="bypass_1.input_1" Name="input_1">
+      <Property LongName="bypass_1.input_1.readerType" Type="1">0</Property>
+      <Property LongName="bypass_1.input_1.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="bypass_1.output_1" Name="output_1">
+      <Property LongName="bypass_1.output_1.subsampling" Type="1">1</Property>
+      <Property LongName="bypass_1.output_1.fifosize" Type="1">16</Property>
+      <Property LongName="bypass_1.output_1.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="bypass_1.nb_channels" Type="1">1</Property>
+    <Property LongName="bypass_1.us_timestamp_offset_1" Type="1">3000</Property>
+    <Property LongName="bypass_1.special_actions_1" Type="4"><![CDATA[4|0|None|Reset to zero after timeout|Hold max value until timeout|Hold min value until timeout]]></Property>
+    <Property LongName="bypass_1.threaded" Type="0">true</Property>
+    <Property LongName="bypass_1.priority" Type="1">128</Property>
+    <Property LongName="bypass_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="bypass_2" Model="bypass" Version="1.5.6" x="1160" y="272" z="0">
+    <Input LongName="bypass_2.input_1" Name="input_1">
+      <Property LongName="bypass_2.input_1.readerType" Type="1">0</Property>
+      <Property LongName="bypass_2.input_1.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="bypass_2.output_1" Name="output_1">
+      <Property LongName="bypass_2.output_1.subsampling" Type="1">1</Property>
+      <Property LongName="bypass_2.output_1.fifosize" Type="1">16</Property>
+      <Property LongName="bypass_2.output_1.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="bypass_2.nb_channels" Type="1">1</Property>
+    <Property LongName="bypass_2.us_timestamp_offset_1" Type="1">0</Property>
+    <Property LongName="bypass_2.special_actions_1" Type="4"><![CDATA[4|1|None|Reset to zero after timeout|Hold max value until timeout|Hold min value until timeout]]></Property>
+    <Property LongName="bypass_2.timeout_1" Type="1" SubType="1">999000</Property>
+    <Property LongName="bypass_2.threaded" Type="0">true</Property>
+    <Property LongName="bypass_2.priority" Type="1">128</Property>
+    <Property LongName="bypass_2.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="DataViewer_1" Model="DataViewer" Version="2.1.2" x="1064" y="176" z="0">
+    <Input LongName="DataViewer_1.input_0" Name="input_0">
+      <Property LongName="DataViewer_1.input_0.readerType" Type="1">4</Property>
+      <Property LongName="DataViewer_1.input_0.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="DataViewer_1.input_1" Name="input_1">
+      <Property LongName="DataViewer_1.input_1.readerType" Type="1">4</Property>
+      <Property LongName="DataViewer_1.input_1.subsampling" Type="1">1</Property>
+    </Input>
+    <Property LongName="DataViewer_1.begin_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="DataViewer_1.widget_begin_config" Type="3" SubType="256"><![CDATA[General Configuration]]></ReadOnlyProperty>
+    <Property LongName="DataViewer_1.autoDirty" Type="0">true</Property>
+    <Property LongName="DataViewer_1.run" Type="0">true</Property>
+    <Property LongName="DataViewer_1.alwaysOnTop" Type="4"><![CDATA[4|0|Only at run time|Only at design time|No|Both at run time and design time]]></Property>
+    <Property LongName="DataViewer_1.moveable" Type="0">true</Property>
+    <Property LongName="DataViewer_1.hidden" Type="0">false</Property>
+    <Property LongName="DataViewer_1.title" Type="3"><![CDATA[DataViewer_1]]></Property>
+    <Property LongName="DataViewer_1.x" Type="1">3163</Property>
+    <Property LongName="DataViewer_1.y" Type="1">702</Property>
+    <Property LongName="DataViewer_1.width" Type="1">538</Property>
+    <Property LongName="DataViewer_1.height" Type="1">498</Property>
+    <Property LongName="DataViewer_1.end_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="DataViewer_1.widget_end_config" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="DataViewer_1.specific_begin_config" Type="3" SubType="256"><![CDATA[Specific Configuration]]></ReadOnlyProperty>
+    <Property LongName="DataViewer_1.nbInputs" Type="1">2</Property>
+    <Property LongName="DataViewer_1.compactMode" Type="0">false</Property>
+    <Property LongName="DataViewer_1.showInfo" Type="0">true</Property>
+    <Property LongName="DataViewer_1.showData" Type="0">true</Property>
+    <Property LongName="DataViewer_1.showPrettyTimestamp" Type="0">true</Property>
+    <Property LongName="DataViewer_1.float32Format" Type="3"><![CDATA[%9g]]></Property>
+    <Property LongName="DataViewer_1.float64Format" Type="3"><![CDATA[%9g]]></Property>
+    <Property LongName="DataViewer_1.integer8Format" Type="3"><![CDATA[%d]]></Property>
+    <Property LongName="DataViewer_1.integer16Format" Type="3"><![CDATA[%d]]></Property>
+    <Property LongName="DataViewer_1.integer32Format" Type="3"><![CDATA[%d]]></Property>
+    <Property LongName="DataViewer_1.integer64Format" Type="3"><![CDATA[%ld]]></Property>
+    <Property LongName="DataViewer_1.unsignedInteger8Format" Type="3"><![CDATA[%u]]></Property>
+    <Property LongName="DataViewer_1.unsignedInteger16Format" Type="3"><![CDATA[%u]]></Property>
+    <Property LongName="DataViewer_1.unsignedInteger32Format" Type="3"><![CDATA[%u]]></Property>
+    <Property LongName="DataViewer_1.unsignedInteger64Format" Type="3"><![CDATA[%lu]]></Property>
+    <Property LongName="DataViewer_1.hexDisplay" Type="0">false</Property>
+    <Property LongName="DataViewer_1.internalState" Type="3" SubType="128"><![CDATA[170;341]]></Property>
+    <Property LongName="DataViewer_1.expandedState" Type="3" SubType="128"><![CDATA[1|hdl_64e_s2_convert_to_XYZ_1.XYZ_points;0|Info:hdl_64e_s2_convert_to_XYZ_1.XYZ_points;1|Data:hdl_64e_s2_convert_to_XYZ_1.XYZ_points;0|]]></Property>
+    <ReadOnlyProperty LongName="DataViewer_1.specific_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <Property LongName="DataViewer_1.threaded" Type="0">true</Property>
+    <Property LongName="DataViewer_1.priority" Type="1">128</Property>
+    <Property LongName="DataViewer_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="DataViewer_2" Model="DataViewer" Version="2.1.2" x="1352" y="392" z="0">
+    <Input LongName="DataViewer_2.input_0" Name="input_0">
+      <Property LongName="DataViewer_2.input_0.readerType" Type="1">4</Property>
+      <Property LongName="DataViewer_2.input_0.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="DataViewer_2.input_1" Name="input_1">
+      <Property LongName="DataViewer_2.input_1.readerType" Type="1">4</Property>
+      <Property LongName="DataViewer_2.input_1.subsampling" Type="1">1</Property>
+    </Input>
+    <Property LongName="DataViewer_2.begin_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="DataViewer_2.widget_begin_config" Type="3" SubType="256"><![CDATA[General Configuration]]></ReadOnlyProperty>
+    <Property LongName="DataViewer_2.autoDirty" Type="0">true</Property>
+    <Property LongName="DataViewer_2.run" Type="0">true</Property>
+    <Property LongName="DataViewer_2.alwaysOnTop" Type="4"><![CDATA[4|0|Only at run time|Only at design time|No|Both at run time and design time]]></Property>
+    <Property LongName="DataViewer_2.moveable" Type="0">true</Property>
+    <Property LongName="DataViewer_2.hidden" Type="0">false</Property>
+    <Property LongName="DataViewer_2.title" Type="3"><![CDATA[]]></Property>
+    <Property LongName="DataViewer_2.x" Type="1">866</Property>
+    <Property LongName="DataViewer_2.y" Type="1">20</Property>
+    <Property LongName="DataViewer_2.width" Type="1">299</Property>
+    <Property LongName="DataViewer_2.height" Type="1">236</Property>
+    <Property LongName="DataViewer_2.end_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="DataViewer_2.widget_end_config" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="DataViewer_2.specific_begin_config" Type="3" SubType="256"><![CDATA[Specific Configuration]]></ReadOnlyProperty>
+    <Property LongName="DataViewer_2.nbInputs" Type="1">2</Property>
+    <Property LongName="DataViewer_2.compactMode" Type="0">false</Property>
+    <Property LongName="DataViewer_2.showInfo" Type="0">true</Property>
+    <Property LongName="DataViewer_2.showData" Type="0">true</Property>
+    <Property LongName="DataViewer_2.showPrettyTimestamp" Type="0">true</Property>
+    <Property LongName="DataViewer_2.float32Format" Type="3"><![CDATA[%9g]]></Property>
+    <Property LongName="DataViewer_2.float64Format" Type="3"><![CDATA[%9g]]></Property>
+    <Property LongName="DataViewer_2.integer8Format" Type="3"><![CDATA[%d]]></Property>
+    <Property LongName="DataViewer_2.integer16Format" Type="3"><![CDATA[%d]]></Property>
+    <Property LongName="DataViewer_2.integer32Format" Type="3"><![CDATA[%I32d]]></Property>
+    <Property LongName="DataViewer_2.integer64Format" Type="3"><![CDATA[%I64d]]></Property>
+    <Property LongName="DataViewer_2.unsignedInteger8Format" Type="3"><![CDATA[%u]]></Property>
+    <Property LongName="DataViewer_2.unsignedInteger16Format" Type="3"><![CDATA[%u]]></Property>
+    <Property LongName="DataViewer_2.unsignedInteger32Format" Type="3"><![CDATA[%I32u]]></Property>
+    <Property LongName="DataViewer_2.unsignedInteger64Format" Type="3"><![CDATA[%I64u]]></Property>
+    <Property LongName="DataViewer_2.hexDisplay" Type="0">false</Property>
+    <Property LongName="DataViewer_2.internalState" Type="3" SubType="128"><![CDATA[74;215]]></Property>
+    <Property LongName="DataViewer_2.expandedState" Type="3" SubType="128"><![CDATA[1|bypass_1.output_1;0|Info:bypass_1.output_1;1|Data:bypass_1.output_1;0|]]></Property>
+    <ReadOnlyProperty LongName="DataViewer_2.specific_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <Property LongName="DataViewer_2.threaded" Type="0">true</Property>
+    <Property LongName="DataViewer_2.priority" Type="1">128</Property>
+    <Property LongName="DataViewer_2.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="GL2_3D_Viewer_1" Model="GL2_3D_Viewer" Version="1.58.0" x="1064" y="32" z="0">
+    <Input LongName="GL2_3D_Viewer_1.object_2_data" Name="object_2_data">
+      <Property LongName="GL2_3D_Viewer_1.object_2_data.readerType" Type="1">2</Property>
+      <Property LongName="GL2_3D_Viewer_1.object_2_data.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="GL2_3D_Viewer_1.camera" Name="camera">
+      <Property LongName="GL2_3D_Viewer_1.camera.readerType" Type="1">4</Property>
+      <Property LongName="GL2_3D_Viewer_1.camera.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="GL2_3D_Viewer_1.projectionMatrix" Name="projectionMatrix">
+      <Property LongName="GL2_3D_Viewer_1.projectionMatrix.readerType" Type="1">2</Property>
+      <Property LongName="GL2_3D_Viewer_1.projectionMatrix.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="GL2_3D_Viewer_1.triggerRefresh" Name="triggerRefresh">
+      <Property LongName="GL2_3D_Viewer_1.triggerRefresh.readerType" Type="1">0</Property>
+      <Property LongName="GL2_3D_Viewer_1.triggerRefresh.subsampling" Type="1">1</Property>
+    </Input>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.objects_subsection_begin" Type="3" SubType="256"><![CDATA[Objects]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.nbObjects" Type="1">3</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_0_subsection_begin" Type="3" SubType="256"><![CDATA[Object 0]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.object_0_class" Type="1">0</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_type" Type="4"><![CDATA[26|13|PointCloud|ColoredPointCloud|PointCloud (to be colorized)|Lines|ColoredLines|Triangles|ColoredTriangles|TexturedTriangles|Quads|ColoredQuads|TexturedQuads|Axis|Cube|Grid|RealObjects|Sphere|TexturedWall|Trajectory|File|Plugin|PolarGrid|Wireframe Cube|PlanarPointCloud|PlanarColoredPointCloud|PlanarPointCloud (to be colorized)|PointCloud with Intensity]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_transform" Type="4"><![CDATA[3|0|Matrix|Position Attitude Scale|Input Matrix]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_matrix" Type="3"><![CDATA[1.0 0.0 0.0 0.0
+0.0 1.0 0.0 0.0
+0.0 0.0 1.0 0.0
+0.0 0.0 0.0 1.0
+]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_width" Type="2">100</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_height" Type="2">100</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_padding" Type="2">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_0_color" Type="1" SubType="4">0</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_0_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_1_subsection_begin" Type="3" SubType="256"><![CDATA[Object 1]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.object_1_class" Type="1">0</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_1_type" Type="4"><![CDATA[26|11|PointCloud|ColoredPointCloud|PointCloud (to be colorized)|Lines|ColoredLines|Triangles|ColoredTriangles|TexturedTriangles|Quads|ColoredQuads|TexturedQuads|Axis|Cube|Grid|RealObjects|Sphere|TexturedWall|Trajectory|File|Plugin|PolarGrid|Wireframe Cube|PlanarPointCloud|PlanarColoredPointCloud|PlanarPointCloud (to be colorized)|PointCloud with Intensity]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_1_transform" Type="4"><![CDATA[3|0|Matrix|Position Attitude Scale|Input Matrix]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_1_matrix" Type="3"><![CDATA[1.0 0.0 0.0 0.0
+0.0 1.0 0.0 0.0
+0.0 0.0 1.0 0.0
+0.0 0.0 0.0 1.0
+]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_1_axis_length" Type="2">1</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_1_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_2_subsection_begin" Type="3" SubType="256"><![CDATA[Object 2]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.object_2_class" Type="1">0</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_type" Type="4"><![CDATA[26|0|PointCloud|ColoredPointCloud|PointCloud (to be colorized)|Lines|ColoredLines|Triangles|ColoredTriangles|TexturedTriangles|Quads|ColoredQuads|TexturedQuads|Axis|Cube|Grid|RealObjects|Sphere|TexturedWall|Trajectory|File|Plugin|PolarGrid|Wireframe Cube|PlanarPointCloud|PlanarColoredPointCloud|PlanarPointCloud (to be colorized)|PointCloud with Intensity]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_transform" Type="4"><![CDATA[3|0|Matrix|Position Attitude Scale|Input Matrix]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_matrix" Type="3"><![CDATA[1.0 0.0 0.0 0.0
+0.0 1.0 0.0 0.0
+0.0 0.0 1.0 0.0
+0.0 0.0 0.0 1.0
+]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_nb_samples" Type="1">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_color" Type="1" SubType="4">16777215</Property>
+    <Property LongName="GL2_3D_Viewer_1.object_2_size" Type="2">1</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.object_2_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.objects_subsection_end" Type="0" SubType="512">true</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.classes_subsection_begin" Type="3" SubType="256"><![CDATA[Classes]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.classEnabledSource" Type="4"><![CDATA[2|0|Properties|Input]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.nbClasses" Type="1">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.class_0_enabled" Type="0">true</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.classes_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.lighting_subsection_begin" Type="3" SubType="256"><![CDATA[Lighting]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.lighting_model" Type="4"><![CDATA[5|0|Ambient|Diffuse|Phong|BlinnPhong|Gaussian]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.lighting_ambient_intensity" Type="2">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.lighting_ambient_color" Type="1" SubType="4">16777215</Property>
+    <Property LongName="GL2_3D_Viewer_1.lighting_attenuation" Type="2">9.999999747e-005</Property>
+    <Property LongName="GL2_3D_Viewer_1.lighting_sqr_attenuation" Type="0">false</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.lighting_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.postproc_subsection_begin" Type="3" SubType="256"><![CDATA[Post-Processing]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.postprocessing_mode" Type="4"><![CDATA[3|0|None|Eye-Dome Lighting|Depth]]></Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.postproc_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.scene_subsection_begin" Type="3" SubType="256"><![CDATA[Scene]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.background_color" Type="1" SubType="4">8388608</Property>
+    <Property LongName="GL2_3D_Viewer_1.wireframe_rendering" Type="0">false</Property>
+    <Property LongName="GL2_3D_Viewer_1.display_axis" Type="0">true</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.scene_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.viewport_subsection_begin" Type="3" SubType="256"><![CDATA[Viewport]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.viewportPlugin" Type="3" SubType="80"><![CDATA[]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.cameraType" Type="4"><![CDATA[7|0|Standard|Anaglyph (red-blue)|Anaglyph (red-cyan)|Anaglyph (red-green)|Anaglyph (blue-red)|Anaglyph (cyan-red)|Anaglyph (green-red)]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.zFocus" Type="2">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.eyeDistance" Type="2">0.009999999776</Property>
+    <Property LongName="GL2_3D_Viewer_1.camera_mode" Type="4"><![CDATA[5|3|Fixed|Key Switcher|Orbiter|Trackball|Input Matrix]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.camera_position" Type="3"><![CDATA[-10.0 0.0 10.0]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.camera_look_at" Type="3"><![CDATA[10.0 0.0 0.0]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.camera_up" Type="3"><![CDATA[0.0 0.0 1.0]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.camera_target" Type="1">0</Property>
+    <Property LongName="GL2_3D_Viewer_1.projection" Type="4"><![CDATA[3|0|Perspective|Orthogonal|Input Matrix]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.zNear" Type="2">1</Property>
+    <Property LongName="GL2_3D_Viewer_1.zFar" Type="2">10000</Property>
+    <Property LongName="GL2_3D_Viewer_1.fovy" Type="2">45</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.viewport_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.window_subsection_begin" Type="3" SubType="256"><![CDATA[Window]]></ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.title" Type="3"><![CDATA[3D Viewer]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.left" Type="1">2030</Property>
+    <Property LongName="GL2_3D_Viewer_1.top" Type="1">618</Property>
+    <Property LongName="GL2_3D_Viewer_1.width" Type="1">640</Property>
+    <Property LongName="GL2_3D_Viewer_1.height" Type="1">480</Property>
+    <Property LongName="GL2_3D_Viewer_1.windowBackend" Type="4"><![CDATA[1|0|Win32]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.sequentialRender" Type="0">false</Property>
+    <Property LongName="GL2_3D_Viewer_1.keepWindowAspectRatio" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.updateWinGeomOnDeath" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.alwaysOnTop" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.fullscreen" Type="0">false</Property>
+    <Property LongName="GL2_3D_Viewer_1.monitorForFullscreen" Type="4"><![CDATA[1|0|0 (0, 0, 1920, 1080)]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.onscreen" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.offscreen" Type="0">false</Property>
+    <Property LongName="GL2_3D_Viewer_1.antialiasing" Type="4"><![CDATA[5|0|None|FSAA 2x|FSAA 4x|FSAA 8x|FSAA 16x]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.displayTitleBar" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.displayBorders" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.refresh_mode" Type="4"><![CDATA[3|0|Fixed|On Demand|Input based]]></Property>
+    <Property LongName="GL2_3D_Viewer_1.refresh_period" Type="1">50000</Property>
+    <Property LongName="GL2_3D_Viewer_1.verbose" Type="0">false</Property>
+    <ReadOnlyProperty LongName="GL2_3D_Viewer_1.window_subsection_end" Type="0" SubType="512">false</ReadOnlyProperty>
+    <Property LongName="GL2_3D_Viewer_1.threaded" Type="0">true</Property>
+    <Property LongName="GL2_3D_Viewer_1.priority" Type="1">128</Property>
+    <Property LongName="GL2_3D_Viewer_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="hdl_64e_s2_convert_to_XYZ_1" Model="hdl_64e_s2_convert_to_XYZ" Version="3.3.2" x="728" y="24" z="0">
+    <Input LongName="hdl_64e_s2_convert_to_XYZ_1.dists" Name="dists">
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.dists.readerType" Type="1">0</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.dists.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="hdl_64e_s2_convert_to_XYZ_1.rotation" Name="rotation">
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.rotation.readerType" Type="1">0</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.rotation.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="hdl_64e_s2_convert_to_XYZ_1.intensities" Name="intensities">
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.intensities.readerType" Type="1">0</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.intensities.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="hdl_64e_s2_convert_to_XYZ_1.block_type" Name="block_type">
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.block_type.readerType" Type="1">0</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.block_type.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="hdl_64e_s2_convert_to_XYZ_1.XYZ_points" Name="XYZ_points">
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.XYZ_points.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.XYZ_points.fifosize" Type="1">8</Property>
+      <Property LongName="hdl_64e_s2_convert_to_XYZ_1.XYZ_points.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.calibration_file" Type="3" SubType="80"><![CDATA[C:/Users/Sanika Patil/Downloads/adas final/circuit1/VLP16_calibration.xml]]><Relative><![CDATA[%RTMAPS_DIAGRAMDIR%/circuit1/VLP16_calibration.xml]]></Relative></Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.force_using_full_calibration_file" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.ignore_zero_intensity_points" Type="0">true</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.output_laser_IDs" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.output_calibrated_intensities" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.output_type" Type="4"><![CDATA[5|0|3D points (XYZ)|Colored points (XYZRGB - Height color scale)|Colored points XYZRGB - Laser ID color)|Colored intensities points (XYZRGB - Color scale)|Colored intensities points (XYZRGB - Grey)]]></Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.use_output_meters" Type="0">true</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.add_heading_filter" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.add_distance_filter" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.add_site_filter" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.VLP16_HDL32_timing_compensation" Type="0">true</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.lidar_model" Type="4"><![CDATA[4|0|VLP16|HDL32|VLP32|VLS128]]></Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.spin_rate" Type="1">600</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.VLP16_HDL32_heading_subsampling" Type="0">false</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.threaded" Type="0">true</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.priority" Type="1">128</Property>
+    <Property LongName="hdl_64e_s2_convert_to_XYZ_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="hdl_64E_s2_udp_decoder_1" Model="hdl_64E_s2_udp_decoder" Version="3.5.6" x="472" y="24" z="0">
+    <Input LongName="hdl_64E_s2_udp_decoder_1.iStream8" Name="iStream8">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.iStream8.readerType" Type="1">0</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.iStream8.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.dists" Name="dists">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.dists.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.dists.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.dists.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.rotation" Name="rotation">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.rotation.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.rotation.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.rotation.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.intensities" Name="intensities">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.intensities.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.intensities.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.intensities.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.block_type" Name="block_type">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.block_type.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.block_type.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.block_type.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.temperature" Name="temperature">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.temperature.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.temperature.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.temperature.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.firmware_version" Name="firmware_version">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.firmware_version.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.firmware_version.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.firmware_version.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.hardware_timestamp" Name="hardware_timestamp">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.hardware_timestamp.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.hardware_timestamp.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.hardware_timestamp.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.software_timestamp" Name="software_timestamp">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.software_timestamp.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.software_timestamp.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.software_timestamp.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.return_mode" Name="return_mode">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.return_mode.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.return_mode.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.return_mode.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="hdl_64E_s2_udp_decoder_1.footer" Name="footer">
+      <Property LongName="hdl_64E_s2_udp_decoder_1.footer.subsampling" Type="1">1</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.footer.fifosize" Type="1">16</Property>
+      <Property LongName="hdl_64E_s2_udp_decoder_1.footer.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.accumulate_360_degrees" Type="0">true</Property>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.verbose" Type="0">false</Property>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.revolution_limit" Type="1">18000</Property>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.p_sensor_model" Type="4"><![CDATA[6|0|Auto detect|VLP-16 (Puck, Puck Hi-Res)|HDL-32|VLP-32C (Ultra Puck)|HDL-64|VLS-128]]></Property>
+    <ReadOnlyProperty LongName="hdl_64E_s2_udp_decoder_1.p_detected_sensor_model" Type="3"><![CDATA[VLP-16]]></ReadOnlyProperty>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.threaded" Type="0">false</Property>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.priority" Type="1">128</Property>
+    <Property LongName="hdl_64E_s2_udp_decoder_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="ImageViewer_1_2" Model="ImageViewer" Version="1.23.3" x="296" y="288" z="0">
+    <Input LongName="ImageViewer_1_2.input" Name="input">
+      <Property LongName="ImageViewer_1_2.input.readerType" Type="1">2</Property>
+      <Property LongName="ImageViewer_1_2.input.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="ImageViewer_1_2.oMouseClick" Name="oMouseClick">
+      <Property LongName="ImageViewer_1_2.oMouseClick.subsampling" Type="1">1</Property>
+      <Property LongName="ImageViewer_1_2.oMouseClick.fifosize" Type="1">16</Property>
+      <Property LongName="ImageViewer_1_2.oMouseClick.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="ImageViewer_1_2.oROI" Name="oROI">
+      <Property LongName="ImageViewer_1_2.oROI.subsampling" Type="1">1</Property>
+      <Property LongName="ImageViewer_1_2.oROI.fifosize" Type="1">16</Property>
+      <Property LongName="ImageViewer_1_2.oROI.periodic" Type="0">false</Property>
+    </Output>
+    <Output LongName="ImageViewer_1_2.oWindowEvent" Name="oWindowEvent">
+      <Property LongName="ImageViewer_1_2.oWindowEvent.subsampling" Type="1">1</Property>
+      <Property LongName="ImageViewer_1_2.oWindowEvent.fifosize" Type="1">16</Property>
+      <Property LongName="ImageViewer_1_2.oWindowEvent.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="ImageViewer_1_2.left" Type="1">717</Property>
+    <Property LongName="ImageViewer_1_2.top" Type="1">50</Property>
+    <Property LongName="ImageViewer_1_2.width" Type="1">640</Property>
+    <Property LongName="ImageViewer_1_2.height" Type="1">480</Property>
+    <Property LongName="ImageViewer_1_2.autoResize" Type="0">true</Property>
+    <Property LongName="ImageViewer_1_2.alwaysOnTop" Type="0">false</Property>
+    <Property LongName="ImageViewer_1_2.fullscreen" Type="0">false</Property>
+    <Property LongName="ImageViewer_1_2.monitorForFullscreen" Type="1">1</Property>
+    <Property LongName="ImageViewer_1_2.displayTitleBar" Type="0">true</Property>
+    <Property LongName="ImageViewer_1_2.displayBorder" Type="0">true</Property>
+    <Property LongName="ImageViewer_1_2.engine" Type="4"><![CDATA[4|2|Direct Show|GDI|OpenGL|Direct Show (VMR 7)]]></Property>
+    <Property LongName="ImageViewer_1_2.keepAspectRatio" Type="0">false</Property>
+    <Property LongName="ImageViewer_1_2.imageAspect" Type="4"><![CDATA[3|0|Anamorphic|Letterbox|Pan And Scan]]></Property>
+    <Property LongName="ImageViewer_1_2.windowBackend" Type="4"><![CDATA[1|0|Win32]]></Property>
+    <Property LongName="ImageViewer_1_2.sequentialRender" Type="0">false</Property>
+    <Property LongName="ImageViewer_1_2.verbose" Type="0">false</Property>
+    <Property LongName="ImageViewer_1_2.threaded" Type="0">true</Property>
+    <Property LongName="ImageViewer_1_2.priority" Type="1">0</Property>
+    <Property LongName="ImageViewer_1_2.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="Led_1" Model="Led" Version="3.0.6" x="1368" y="272" z="0">
+    <Input LongName="Led_1.input0" Name="input0">
+      <Property LongName="Led_1.input0.readerType" Type="1">2</Property>
+      <Property LongName="Led_1.input0.subsampling" Type="1">1</Property>
+    </Input>
+    <Property LongName="Led_1.begin_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Led_1.widget_begin_config" Type="3" SubType="256"><![CDATA[General Configuration]]></ReadOnlyProperty>
+    <Property LongName="Led_1.autoDirty" Type="0">true</Property>
+    <Property LongName="Led_1.run" Type="0">true</Property>
+    <Property LongName="Led_1.alwaysOnTop" Type="4"><![CDATA[4|0|Only at run time|Only at design time|No|Both at run time and design time]]></Property>
+    <Property LongName="Led_1.moveable" Type="0">true</Property>
+    <Property LongName="Led_1.hidden" Type="0">false</Property>
+    <Property LongName="Led_1.title" Type="3"><![CDATA[]]></Property>
+    <Property LongName="Led_1.x" Type="1">28</Property>
+    <Property LongName="Led_1.y" Type="1">87</Property>
+    <Property LongName="Led_1.width" Type="1">269</Property>
+    <Property LongName="Led_1.height" Type="1">163</Property>
+    <Property LongName="Led_1.end_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Led_1.widget_end_config" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Led_1.vector_begin_config" Type="3" SubType="256"><![CDATA[Multiple Widgets Configuration]]></ReadOnlyProperty>
+    <Property LongName="Led_1.numberOfWidgets" Type="1">1</Property>
+    <Property LongName="Led_1.widgetLayout" Type="4"><![CDATA[2|0|Horizontal|Vertical]]></Property>
+    <Property LongName="Led_1.showAdditionalTitles" Type="0">false</Property>
+    <Property LongName="Led_1.guard_vector" Type="0" SubType="128">false</Property>
+    <ReadOnlyProperty LongName="Led_1.vector_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Led_1.specific_begin_config" Type="3" SubType="256"><![CDATA[Specific Configuration]]></ReadOnlyProperty>
+    <Property LongName="Led_1.numberOfStates" Type="1">2</Property>
+    <Property LongName="Led_1.colorState0" Type="1" SubType="4">0</Property>
+    <Property LongName="Led_1.colorState1" Type="1" SubType="4">255</Property>
+    <ReadOnlyProperty LongName="Led_1.specific_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <Property LongName="Led_1.threaded" Type="0">true</Property>
+    <Property LongName="Led_1.priority" Type="1">128</Property>
+    <Property LongName="Led_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="ObstacleDetection_2" Model="ObstacleDetection" Version="1.0" x="832" y="392" z="0">
+    <Input LongName="ObstacleDetection_2.pointcloud" Name="pointcloud">
+      <Property LongName="ObstacleDetection_2.pointcloud.readerType" Type="1">0</Property>
+      <Property LongName="ObstacleDetection_2.pointcloud.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="ObstacleDetection_2.threshold" Name="threshold">
+      <Property LongName="ObstacleDetection_2.threshold.readerType" Type="1">4</Property>
+      <Property LongName="ObstacleDetection_2.threshold.subsampling" Type="1">1</Property>
+    </Input>
+    <Output LongName="ObstacleDetection_2.detection" Name="detection">
+      <Property LongName="ObstacleDetection_2.detection.subsampling" Type="1">1</Property>
+      <Property LongName="ObstacleDetection_2.detection.fifosize" Type="1">16</Property>
+      <Property LongName="ObstacleDetection_2.detection.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="ObstacleDetection_2.ZoneWidth" Type="2">2.5</Property>
+    <Property LongName="ObstacleDetection_2.ZoneDistMin" Type="2">0.5</Property>
+    <Property LongName="ObstacleDetection_2.ZoneDistMax" Type="2">15</Property>
+    <Property LongName="ObstacleDetection_2.ZoneHeightMin" Type="2">-1.5</Property>
+    <Property LongName="ObstacleDetection_2.ZoneHeightMax" Type="2">0.5</Property>
+    <Property LongName="ObstacleDetection_2.PointStride" Type="1">5</Property>
+    <Property LongName="ObstacleDetection_2.threaded" Type="0">true</Property>
+    <Property LongName="ObstacleDetection_2.priority" Type="1">128</Property>
+    <Property LongName="ObstacleDetection_2.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="Oscilloscope_1" Model="Oscilloscope" Version="5.0.10" x="1304" y="88" z="0">
+    <Input LongName="Oscilloscope_1.inputA" Name="inputA">
+      <Property LongName="Oscilloscope_1.inputA.readerType" Type="1">0</Property>
+      <Property LongName="Oscilloscope_1.inputA.subsampling" Type="1">1</Property>
+    </Input>
+    <Input LongName="Oscilloscope_1.inputB" Name="inputB">
+      <Property LongName="Oscilloscope_1.inputB.readerType" Type="1">0</Property>
+      <Property LongName="Oscilloscope_1.inputB.subsampling" Type="1">1</Property>
+    </Input>
+    <Property LongName="Oscilloscope_1.begin_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Oscilloscope_1.widget_begin_config" Type="3" SubType="256"><![CDATA[General Configuration]]></ReadOnlyProperty>
+    <Property LongName="Oscilloscope_1.autoDirty" Type="0">false</Property>
+    <Property LongName="Oscilloscope_1.run" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.alwaysOnTop" Type="4"><![CDATA[4|0|Only at run time|Only at design time|No|Both at run time and design time]]></Property>
+    <Property LongName="Oscilloscope_1.moveable" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.hidden" Type="0">false</Property>
+    <Property LongName="Oscilloscope_1.title" Type="3"><![CDATA[]]></Property>
+    <Property LongName="Oscilloscope_1.x" Type="1">28</Property>
+    <Property LongName="Oscilloscope_1.y" Type="1">262</Property>
+    <Property LongName="Oscilloscope_1.width" Type="1">400</Property>
+    <Property LongName="Oscilloscope_1.height" Type="1">350</Property>
+    <Property LongName="Oscilloscope_1.end_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Oscilloscope_1.widget_end_config" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Oscilloscope_1.specific_begin_config" Type="3" SubType="256"><![CDATA[Specific Configuration]]></ReadOnlyProperty>
+    <Property LongName="Oscilloscope_1.nbInputs" Type="1">2</Property>
+    <Property LongName="Oscilloscope_1.timeScale" Type="2">1</Property>
+    <Property LongName="Oscilloscope_1.timeOffset" Type="2">0</Property>
+    <Property LongName="Oscilloscope_1.scroll" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.showCommonPanel" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.showChannelPanel" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.triggerChannel" Type="4"><![CDATA[2|0|A|B]]></Property>
+    <Property LongName="Oscilloscope_1.triggerLevel" Type="2">0.5</Property>
+    <Property LongName="Oscilloscope_1.triggerSlope" Type="4"><![CDATA[3|1|any|positive|negative]]></Property>
+    <Property LongName="Oscilloscope_1.memory" Type="1">500000</Property>
+    <Property LongName="Oscilloscope_1.pensWidth" Type="2">1</Property>
+    <Property LongName="Oscilloscope_1.refreshPeriod" Type="1">40000</Property>
+    <Property LongName="Oscilloscope_1.inputA_name" Type="3"><![CDATA[Channel A]]></Property>
+    <Property LongName="Oscilloscope_1.inputA_scale" Type="2">0.1666666667</Property>
+    <Property LongName="Oscilloscope_1.inputA_offset" Type="2">-0.5</Property>
+    <Property LongName="Oscilloscope_1.inputA_isSigned" Type="0">false</Property>
+    <Property LongName="Oscilloscope_1.inputA_mode" Type="4"><![CDATA[3|0|Interpolated|Steps|Vertical bars]]></Property>
+    <Property LongName="Oscilloscope_1.inputA_color" Type="1" SubType="4">4227327</Property>
+    <Property LongName="Oscilloscope_1.inputA_showScale" Type="0">false</Property>
+    <Property LongName="Oscilloscope_1.inputB_name" Type="3"><![CDATA[Channel B]]></Property>
+    <Property LongName="Oscilloscope_1.inputB_scale" Type="2">1</Property>
+    <Property LongName="Oscilloscope_1.inputB_offset" Type="2">0</Property>
+    <Property LongName="Oscilloscope_1.inputB_isSigned" Type="0">false</Property>
+    <Property LongName="Oscilloscope_1.inputB_mode" Type="4"><![CDATA[3|0|Interpolated|Steps|Vertical bars]]></Property>
+    <Property LongName="Oscilloscope_1.inputB_color" Type="1" SubType="4">16776960</Property>
+    <Property LongName="Oscilloscope_1.inputB_showScale" Type="0">false</Property>
+    <ReadOnlyProperty LongName="Oscilloscope_1.specific_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <Property LongName="Oscilloscope_1.threaded" Type="0">true</Property>
+    <Property LongName="Oscilloscope_1.priority" Type="1">128</Property>
+    <Property LongName="Oscilloscope_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="Player_1" Model="Player" Version="2.18.0" x="0" y="24" z="0">
+    <Output LongName="Player_1.CustomRawSocketClient_velodyne.output" Name="CustomRawSocketClient_velodyne.output">
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.subsampling" Type="1">1</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.fifosize" Type="1">128</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.periodic" Type="0">false</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.replayPath" Type="3" SubType="96"><![CDATA[]]></Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.fastReplayPath" Type="3" SubType="96"><![CDATA[]]></Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.replayMode" Type="4"><![CDATA[3|0|Normal|Immediate|Timestamp]]></Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.autopause" Type="0">false</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.threaded" Type="0">false</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.priority" Type="1">128</Property>
+      <Property LongName="Player_1.CustomRawSocketClient_velodyne.output.replayThreadPriority" Type="1">128</Property>
+    </Output>
+    <Output LongName="Player_1.Video4Linux_1.output" Name="Video4Linux_1.output">
+      <Property LongName="Player_1.Video4Linux_1.output.subsampling" Type="1">1</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.fifosize" Type="1">16</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.periodic" Type="0">false</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.replayPath" Type="3" SubType="96"><![CDATA[]]></Property>
+      <Property LongName="Player_1.Video4Linux_1.output.fastReplayPath" Type="3" SubType="96"><![CDATA[]]></Property>
+      <Property LongName="Player_1.Video4Linux_1.output.replayMode" Type="4"><![CDATA[3|0|Normal|Immediate|Timestamp]]></Property>
+      <Property LongName="Player_1.Video4Linux_1.output.autopause" Type="0">false</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.threaded" Type="0">true</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.priority" Type="1">128</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.replayThreadPriority" Type="1">128</Property>
+      <Property LongName="Player_1.Video4Linux_1.output.video_stream_copy_output_buffer" Type="1">0</Property>
+    </Output>
+    <Output LongName="Player_1.peak_pcanbasic_1.output" Name="peak_pcanbasic_1.output">
+      <Property LongName="Player_1.peak_pcanbasic_1.output.subsampling" Type="1">1</Property>
+      <Property LongName="Player_1.peak_pcanbasic_1.output.fifosize" Type="1">16</Property>
+      <Property LongName="Player_1.peak_pcanbasic_1.output.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="Player_1.recordingType" Type="4"><![CDATA[4|0|Single rec path|Multiple rec paths (separated by newline)|Splitted rec (indicating a rec path)|Path to a ".recs" file]]></Property>
+    <Property LongName="Player_1.file" Type="3" SubType="80"><![CDATA[C:/Users/Sanika Patil/Downloads/adas final/circuit1/RecFile_1_20210512_084847.rec]]><Relative><![CDATA[%RTMAPS_DIAGRAMDIR%/circuit1/RecFile_1_20210512_084847.rec]]></Relative></Property>
+    <Property LongName="Player_1.offset" Type="1">0</Property>
+    <Property LongName="Player_1.beginning" Type="1">0</Property>
+    <Property LongName="Player_1.end" Type="1">0</Property>
+    <Property LongName="Player_1.timelag" Type="1">100000</Property>
+    <Property LongName="Player_1.update" Type="0">true</Property>
+    <ReadOnlyProperty LongName="Player_1.replayPath" Type="3"><![CDATA[C:/Users/Sanika Patil/Downloads/adas final/circuit1/]]></ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.comments" Type="3"><![CDATA[]]></ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.ahead" Type="1">87374</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.percentage" Type="1">0</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.time" Type="1">0</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.first" Type="1">743184</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Player_1.last" Type="1">311430008</ReadOnlyProperty>
+    <Property LongName="Player_1.serverThreadPriority" Type="1">200</Property>
+    <Property LongName="Player_1.mainClientThreadPriority" Type="1">200</Property>
+    <Property LongName="Player_1.threaded" Type="0">true</Property>
+    <Property LongName="Player_1.priority" Type="1">200</Property>
+    <Property LongName="Player_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Component InstanceName="Slider_1" Model="Slider" Version="2.0.7" x="528" y="288" z="0">
+    <Output LongName="Slider_1.output0" Name="output0">
+      <Property LongName="Slider_1.output0.subsampling" Type="1">1</Property>
+      <Property LongName="Slider_1.output0.fifosize" Type="1">16</Property>
+      <Property LongName="Slider_1.output0.periodic" Type="0">false</Property>
+    </Output>
+    <Property LongName="Slider_1.begin_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Slider_1.widget_begin_config" Type="3" SubType="256"><![CDATA[General Configuration]]></ReadOnlyProperty>
+    <Property LongName="Slider_1.autoDirty" Type="0">true</Property>
+    <Property LongName="Slider_1.run" Type="0">true</Property>
+    <Property LongName="Slider_1.alwaysOnTop" Type="4"><![CDATA[4|0|Only at run time|Only at design time|No|Both at run time and design time]]></Property>
+    <Property LongName="Slider_1.moveable" Type="0">true</Property>
+    <Property LongName="Slider_1.hidden" Type="0">false</Property>
+    <Property LongName="Slider_1.title" Type="3"><![CDATA[]]></Property>
+    <Property LongName="Slider_1.x" Type="1">829</Property>
+    <Property LongName="Slider_1.y" Type="1">381</Property>
+    <Property LongName="Slider_1.width" Type="1">70</Property>
+    <Property LongName="Slider_1.height" Type="1">300</Property>
+    <Property LongName="Slider_1.end_guard" Type="0" SubType="128">true</Property>
+    <ReadOnlyProperty LongName="Slider_1.widget_end_config" Type="0" SubType="512">false</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Slider_1.vector_begin_config" Type="3" SubType="256"><![CDATA[Multiple Widgets Configuration]]></ReadOnlyProperty>
+    <Property LongName="Slider_1.numberOfWidgets" Type="1">1</Property>
+    <Property LongName="Slider_1.widgetLayout" Type="4"><![CDATA[2|1|Horizontal|Vertical]]></Property>
+    <Property LongName="Slider_1.showAdditionalTitles" Type="0">false</Property>
+    <Property LongName="Slider_1.guard_vector" Type="0" SubType="128">false</Property>
+    <ReadOnlyProperty LongName="Slider_1.vector_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <ReadOnlyProperty LongName="Slider_1.specific_begin_config" Type="3" SubType="256"><![CDATA[Specific Configuration]]></ReadOnlyProperty>
+    <Property LongName="Slider_1.orientation0" Type="4"><![CDATA[2|1|HORIZONTAL|VERTICAL]]></Property>
+    <Property LongName="Slider_1.min0" Type="2">0</Property>
+    <Property LongName="Slider_1.max0" Type="2">1000</Property>
+    <Property LongName="Slider_1.mode0" Type="4"><![CDATA[2|0|Continous|Step]]></Property>
+    <Property LongName="Slider_1.value0" Type="2">604.3308912</Property>
+    <Property LongName="Slider_1.samplingTime0" Type="1" SubType="1">50000</Property>
+    <Property LongName="Slider_1.step0" Type="1">1</Property>
+    <ReadOnlyProperty LongName="Slider_1.specific_end_config" Type="0" SubType="512">true</ReadOnlyProperty>
+    <Property LongName="Slider_1.threaded" Type="0">true</Property>
+    <Property LongName="Slider_1.priority" Type="1">128</Property>
+    <Property LongName="Slider_1.autoStart" Type="0">true</Property>
+  </Component>
+  <Connection Output="ObstacleDetection_2.detection" Input="bypass_1.input_1"/>
+  <Connection Output="bypass_1.output_1" Input="bypass_2.input_1"/>
+  <Connection Output="hdl_64e_s2_convert_to_XYZ_1.XYZ_points" Input="DataViewer_1.input_0"/>
+  <Connection Output="bypass_1.output_1" Input="DataViewer_2.input_0"/>
+  <Connection Output="hdl_64e_s2_convert_to_XYZ_1.XYZ_points" Input="GL2_3D_Viewer_1.object_2_data"/>
+  <Connection Output="hdl_64E_s2_udp_decoder_1.dists" Input="hdl_64e_s2_convert_to_XYZ_1.dists"/>
+  <Connection Output="hdl_64E_s2_udp_decoder_1.rotation" Input="hdl_64e_s2_convert_to_XYZ_1.rotation"/>
+  <Connection Output="hdl_64E_s2_udp_decoder_1.intensities" Input="hdl_64e_s2_convert_to_XYZ_1.intensities"/>
+  <Connection Output="hdl_64E_s2_udp_decoder_1.block_type" Input="hdl_64e_s2_convert_to_XYZ_1.block_type"/>
+  <Connection Output="Player_1.CustomRawSocketClient_velodyne.output" Input="hdl_64E_s2_udp_decoder_1.iStream8">
+    <Replay Method="rrmstream"/>
+  </Connection>
+  <Connection Output="Player_1.Video4Linux_1.output" Input="ImageViewer_1_2.input">
+    <Replay Method="video_file"/>
+  </Connection>
+  <Connection Output="bypass_2.output_1" Input="Led_1.input0"/>
+  <Connection Output="hdl_64e_s2_convert_to_XYZ_1.XYZ_points" Input="ObstacleDetection_2.pointcloud"/>
+  <Connection Output="Slider_1.output0" Input="ObstacleDetection_2.threshold"/>
+  <Connection Output="bypass_2.output_1" Input="Oscilloscope_1.inputA"/>
+  <RTBoardView ID="JavaStudio1.0">
+    <ComponentBox InstanceName="ImageViewer_1_2" reversed="false">
+      <Description/>
+    </ComponentBox>
+    <ConnectionShape InstanceName="AnyColorSpaceConverter_2.imgInput" color="0"/>
+    <ConnectionShape InstanceName="BlobAnalyzer_1.input" color="0"/>
+    <ConnectionShape InstanceName="bypass_1.input_1" color="0"/>
+    <ConnectionShape InstanceName="bypass_2.input_1" color="0"/>
+    <ConnectionShape InstanceName="CropAndDecimate_1.input" color="0"/>
+    <ConnectionShape InstanceName="DataViewer_1.input_0" color="0"/>
+    <ConnectionShape InstanceName="DataViewer_2.input_0" color="0"/>
+    <ConnectionShape InstanceName="GL2_3D_Viewer_1.object_2_data" color="0"/>
+    <ConnectionShape InstanceName="hdl_64e_s2_convert_to_XYZ_1.block_type" color="0"/>
+    <ConnectionShape InstanceName="hdl_64e_s2_convert_to_XYZ_1.dists" color="0"/>
+    <ConnectionShape InstanceName="hdl_64e_s2_convert_to_XYZ_1.intensities" color="0"/>
+    <ConnectionShape InstanceName="hdl_64e_s2_convert_to_XYZ_1.rotation" color="0"/>
+    <ConnectionShape InstanceName="hdl_64E_s2_udp_decoder_1.iStream8" color="0"/>
+    <ConnectionShape InstanceName="ImageViewer_1_1_1.iDrawingObjects" color="0"/>
+    <ConnectionShape InstanceName="ImageViewer_1_1_1.input" color="0"/>
+    <ConnectionShape InstanceName="ImageViewer_1_1_1_1.input" color="0"/>
+    <ConnectionShape InstanceName="ImageViewer_1_2.input" color="0"/>
+    <ConnectionShape InstanceName="Led_1.input0" color="0"/>
+    <ConnectionShape InstanceName="ObstacleDetection_2.pointcloud" color="0"/>
+    <ConnectionShape InstanceName="ObstacleDetection_2.threshold" color="0"/>
+    <ConnectionShape InstanceName="OpenCV_HistogramEqualize_1.imageIn" color="0"/>
+    <ConnectionShape InstanceName="OpenCV_Threshold_1.imageIn" color="0"/>
+    <ConnectionShape InstanceName="Oscilloscope_1.inputA" color="0"/>
+    <ConnectionShape InstanceName="Splitter_1.input" color="0"/>
+  </RTBoardView>
+</RTMapsDiagram>
